@@ -1,0 +1,17 @@
+# Maven
+/target/
+
+# Eclipse
+/.settings/
+/.classpath
+/.project
+/.factorypath
+/.apt_generated/
+/.apt_generated_tests/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
