@@ -1,0 +1,40 @@
+spring frame - java 응용프로그램을 쉽게 만들기위함
+
+java 응용프로그램 - 웹, 시스템, 게임, 데스크탑app, ERP, CRM ....
+
+프레임워크 : 어떤 일을 효율적이고 체계적으로 수행할 수 있도록 미리 만들어 놓은 기분 구조나 작업틀
+
+VMWare - 세계적으로 유명한 가상화 서버(클라우드) 구축
+
+spring framework 
+	+ spring core 모듈(부품)
+	+ spring MVC 모듈(부품)
+	+ spring security 모듈(부품) - 인증(Authentication), 인가(Authoriztion)
+	+ spring data 모듈(부품)
+	
+
+---------------------------
+spring legacy(초창기)
+- JDK11 이하 사용가능, STS3(일반적으로 사용, Eclipse copy)
+
+
+spring boot(최근)
+- JDK 17이상 사용가능, Intellij(일반적으로 사용) or STS4
+
+
+
+----------------------------
+spring core
+- DI, IoC 개념
+	- DI : Dependency Injection(의존성 주입)
+	- IoC : Inversion of Control(제어의 역전)
+	
+	
+Spring IoC Container
+
+spring legacy : JDK 11, STS3, 빌드툴(maven)
+spring boot : JDK17, intelliJ 빌드툴(gradle)
+
+spring 모듈 lib를 main 레퍼지토리에서 가져와 로컬 레퍼지토리에 둔다.
+
+Maven Repository -> spring context 코드를 pom.xml dependencies 안에 붙여넣는다.
